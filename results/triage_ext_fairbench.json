@@ -1,0 +1,92 @@
+{
+ "_cells_only_baseline": {
+  "auroc": 0.4202628419788968,
+  "auprc": 0.4425434220212703,
+  "n_cell_types": 7,
+  "prevalence": 0.42696629213483145
+ },
+ "Clean5": {
+  "n_genes": 5,
+  "raw_auroc": 0.49958930940797375,
+  "cells_plus_panel_auroc": 0.4615214506855373,
+  "beyond_cells_auroc": 0.5097723299846254,
+  "incremental_gain": 0.0412586087066405,
+  "gain_ci95": [
+   -0.016453164228661558,
+   0.13522054602479724
+  ],
+  "gain_p_le_0": 0.09795102448775612,
+  "raw_auprc": 0.48598102446463226,
+  "cells_plus_panel_auprc": 0.4571091896864396
+ },
+ "TwoGene_ANKRD22_GBP5": {
+  "n_genes": 2,
+  "raw_auroc": 0.5134580147848613,
+  "cells_plus_panel_auroc": 0.5103304479686612,
+  "beyond_cells_auroc": 0.524641435521577,
+  "incremental_gain": 0.09006760598976443,
+  "gain_ci95": [
+   0.051648527177602266,
+   0.1446643847795164
+  ],
+  "gain_p_le_0": 0.0004997501249375312,
+  "raw_auprc": 0.523146614962698,
+  "cells_plus_panel_auprc": 0.5244153299624293
+ },
+ "RISK6": {
+  "n_genes": 6,
+  "raw_auroc": 0.505202080832333,
+  "cells_plus_panel_auroc": 0.47638002569448834,
+  "beyond_cells_auroc": 0.492281122975506,
+  "incremental_gain": 0.056117183715591545,
+  "gain_ci95": [
+   -0.009237071716107716,
+   0.15240645883444195
+  ],
+  "gain_p_le_0": 0.05247376311844078,
+  "raw_auprc": 0.4683247929126652,
+  "cells_plus_panel_auprc": 0.4565146727713426
+ },
+ "RISK11": {
+  "n_genes": 10,
+  "raw_auroc": 0.6937195931003981,
+  "cells_plus_panel_auroc": 0.6513552789536867,
+  "beyond_cells_auroc": 0.5269054990417219,
+  "incremental_gain": 0.23109243697478993,
+  "gain_ci95": [
+   0.10811828678839949,
+   0.2609255483578814
+  ],
+  "gain_p_le_0": 0.0004997501249375312,
+  "raw_auprc": 0.7047821308667084,
+  "cells_plus_panel_auprc": 0.662284742938132
+ },
+ "Sweeney3": {
+  "n_genes": 3,
+  "raw_auroc": 0.6340957435605822,
+  "cells_plus_panel_auroc": 0.5216297045133843,
+  "beyond_cells_auroc": 0.5839809608053748,
+  "incremental_gain": 0.10136686253448751,
+  "gain_ci95": [
+   0.03872874233254456,
+   0.22158358678196582
+  ],
+  "gain_p_le_0": 0.0004997501249375312,
+  "raw_auprc": 0.689914420481759,
+  "cells_plus_panel_auprc": 0.572192437204032
+ },
+ "Asif4": {
+  "n_genes": 4,
+  "raw_auroc": 0.4774436090225564,
+  "cells_plus_panel_auroc": 0.41689307301868117,
+  "beyond_cells_auroc": 0.4762957814704829,
+  "incremental_gain": -0.0033697689602156244,
+  "gain_ci95": [
+   -0.05650785853596023,
+   0.08697592635577814
+  ],
+  "gain_p_le_0": 0.5087456271864068,
+  "raw_auprc": 0.5292944795417651,
+  "cells_plus_panel_auprc": 0.4430033285210675
+ }
+}
