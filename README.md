@@ -130,10 +130,8 @@ base decision and the guards.
   exceeds GitHub's 100 MB per-file limit and is therefore distributed through the
   Zenodo archive of this repository (DOI below), not tracked in Git. See
   `data/README.md`.
-- **Archived release with a citable DOI:** Zenodo, DOI 10.5281/zenodo.XXXXXXX
-  (replace with the DOI you obtain at release; see the deposit instructions you were
-  given).
-
+- **Archived release with a citable DOI:** Zenodo, DOI 10.5281/zenodo.25142307
+  
 ## How to cite
 
 If you use this code or the processed data, please cite the article and this
